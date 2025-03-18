@@ -3,15 +3,11 @@ package com.example.viikko9;
 import java.util.Calendar;
 
 public class Note {
+    private static int counter = 0;
     public int Id;
     public String title;
     public String content;
     public String timeAndDate;
-    public static int counter;
-
-    public Note() {
-        counter = 0;
-    }
 
     public Note(String title, String content) {
         this.Id = counter++;
@@ -29,6 +25,4 @@ public class Note {
                 calendar.get(Calendar.MONTH) + 1,
                 calendar.get(Calendar.YEAR));
     }
-
 }
-

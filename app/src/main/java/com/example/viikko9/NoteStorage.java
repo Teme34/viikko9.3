@@ -6,8 +6,7 @@ public class NoteStorage {
     private ArrayList<Note> notes = new ArrayList<>();
     private static NoteStorage storage = null;
 
-    private NoteStorage() {
-    }
+    private NoteStorage() {}
 
     public static NoteStorage getInstance() {
         if (storage == null) {
@@ -24,5 +23,3 @@ public class NoteStorage {
         notes.add(note);
     }
 }
-
-

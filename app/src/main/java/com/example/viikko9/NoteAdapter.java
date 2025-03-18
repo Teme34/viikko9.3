@@ -38,4 +38,6 @@ public class NoteAdapter extends RecyclerView.Adapter<NoteViewHolder> {
     public int getItemCount() {
         return notes.size();
     }
+
+
 }

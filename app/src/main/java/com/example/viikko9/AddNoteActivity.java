@@ -23,8 +23,16 @@ public class AddNoteActivity extends AppCompatActivity {
     public void addNote(View view) {
         String title = titleEdit.getText().toString();
         String content = contentEdit.getText().toString();
-        Note note = new Note(title, content);
-        NoteStorage.getInstance().addNote(note);
+
+        // source: stackoverflow.com
+        if (title.isEmpty()) {
+            finish();
+            return;
+        }
+
+        Note newNote = new Note(title, content);
+        NoteStorage.getInstance().addNote(newNote);
+
         finish();
     }
 }

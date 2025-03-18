@@ -11,6 +11,7 @@ public class ListNotesActivity extends AppCompatActivity {
 
     private NoteStorage storage;
     private RecyclerView recyclerView;
+    private NoteAdapter adapter;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,6 +23,10 @@ public class ListNotesActivity extends AppCompatActivity {
         recyclerView = findViewById(R.id.ListNotesRV);
 
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
-        recyclerView.setAdapter(new NoteAdapter(this, storage.getNotes()));
+
+        adapter = new NoteAdapter(this, storage.getNotes());
+        recyclerView.setAdapter(adapter);
+
     }
+
 }
