@@ -3,7 +3,7 @@ package com.example.viikko9;
 import java.util.Calendar;
 
 public class Note {
-    private static int counter = 0;
+    private static int counter = 1;
     public int Id;
     public String title;
     public String content;
